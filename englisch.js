@@ -3538,4 +3538,7 @@ Alle freigeschaltet = All unlocked
 Nächste: {}, Boss = Next: {}, boss
 Gold ab # Sternen (# / #) = Gold at # stars (# / #)
 Deine Sets bringen dir = Your sets give you
+Einer muss mit = Someone has to go
+Trupp voll = Squad full
+Nimm erst jemanden raus = Take someone out first
 `;
