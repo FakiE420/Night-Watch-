@@ -1,0 +1,1 @@
+window.NWNETZ={key:"",url:""};

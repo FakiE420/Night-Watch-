@@ -1,0 +1,15 @@
+{
+  "rules": {
+    "tafel": {
+      ".read": "auth != null",
+      ".indexOn": ["at"],
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['n','er','ek','bt','ww','wr','wk','td','tr','tk','at'])",
+        "n": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 14" },
+        "at": { ".validate": "newData.isNumber() && newData.val() <= now + 600000" },
+        "$feld": { ".validate": "$feld.matches(/^(er|ek|bt|ww|wr|wk|td|tr|tk)$/) && newData.isNumber() && newData.val() >= 0 && newData.val() < 100000000" }
+      }
+    }
+  }
+}
