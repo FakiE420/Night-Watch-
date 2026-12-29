@@ -3541,4 +3541,13 @@ Deine Sets bringen dir = Your sets give you
 Einer muss mit = Someone has to go
 Trupp voll = Squad full
 Nimm erst jemanden raus = Take someone out first
+Startbildschirm = Start screen
+Spielbild = Game view
+Abendrot = Sunset
+Vollmond = Full Moon
+Blutmond = Blood Moon
+Schneefront = Snow Front
+Giftnebel = Toxic Fog
+Bombennacht = Air Raid
+Altes Plakat = Old Poster
 `;
