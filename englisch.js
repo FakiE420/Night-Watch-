@@ -3556,4 +3556,7 @@ Frühling = Spring
 Sommer = Summer
 Herbst = Autumn
 Winter = Winter
+Kirschblüte = Cherry Blossom
+Sommerhitze = Summer Heat
+Herbstlaub = Autumn Leaves
 `;
