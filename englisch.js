@@ -3952,4 +3952,9 @@ Belohnung = Reward
 Seuche = Plague
 Rekord = Record
 Figur = Character
+Deine Horde ist dein Schild = Your horde is your shield
+Sie geht vor dir und fängt Kugeln ab = It walks in front of you and catches bullets
+Der Kreis um dich = The circle around you
+Wer ihn betritt, wird von der Horde gepackt = Whoever enters it gets grabbed by the horde
+Alle # Opfer: eine Mutation = Every # victims: one mutation
 `;
