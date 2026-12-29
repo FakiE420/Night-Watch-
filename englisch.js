@@ -3550,4 +3550,10 @@ Schneefront = Snow Front
 Giftnebel = Toxic Fog
 Bombennacht = Air Raid
 Altes Plakat = Old Poster
+Jahreszeit = Season
+Wechselt von selbst = Changes on its own
+Frühling = Spring
+Sommer = Summer
+Herbst = Autumn
+Winter = Winter
 `;
