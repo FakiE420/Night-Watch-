@@ -3997,4 +3997,10 @@ Jetzt Legendär = Now Legendary
 Jetzt Mythisch = Now Mythic
 {} angelegt = {} equipped
 Nur für = Only for
+Bestes angelegt ✓ = Best equipped ✓
+Keine freien Teile = No free pieces
+Alles ablegen = Take all off
+Ablegen = Take off
+Nehmen = Take
+Trägt gerade = Worn by
 `;
