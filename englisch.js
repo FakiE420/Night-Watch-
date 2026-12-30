@@ -3969,8 +3969,6 @@ Legendäres Teil sicher in # Kisten = Legendary piece guaranteed in # crates
 Nächste Kiste: Legendäres Teil sicher = Next crate: legendary piece guaranteed
 Lieblingsmontur: = Favorite outfit:
 Lieblingsmontur +# = Favorite outfit +#
-Montur für alle = Outfit for everyone
-Nur für diese Figur = Only this character
 Trage # Teile einer Montur für ihren ersten Vorteil = Wear # pieces of one outfit for its first bonus
 # Teile, # Monturen = # pieces, # outfits
 Alle Monturen = All outfits
@@ -3998,4 +3996,5 @@ Jetzt Episch = Now Epic
 Jetzt Legendär = Now Legendary
 Jetzt Mythisch = Now Mythic
 {} angelegt = {} equipped
+Nur für = Only for
 `;
