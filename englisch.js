@@ -4078,4 +4078,8 @@ Trage # Teile einer Klasse für ihren ersten Bonus = Wear # pieces of one class 
 Alle Klassen = All classes
 Erster Bonus = First bonus
 Voller Bonus = Full bonus
+Nächste Entscheidung = Next choice
+Noch # Einsätze = # more missions
+Noch # Einsatz = # more mission
+Du hast alles entschieden. = You have decided everything.
 `;
